@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e269-complete-identifiability-2026-11-25",
+  "seal": "OMEGA-000000228",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T13:44:12Z",
+  "sealed_merkle_root": "a5978d92d5bb5a0719744c2f277a41a7bbbf5b5eb9475d55d673d7e4efa4d507",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
